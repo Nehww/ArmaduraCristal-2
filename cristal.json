@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "cristal:cristal"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "cristal:cristal"
+      }
+    ]
+  }
+}

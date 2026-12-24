@@ -1,0 +1,18 @@
+COMO OBTENER ArmaduraCristal.jar SIN INSTALAR JAVA NI GRADLE
+
+Este proyecto incluye una compilacion automatica en GitHub Actions. GitHub compila el mod en la nube usando Java 25.
+
+1. Inicia sesion o crea una cuenta gratuita en https://github.com
+2. Pulsa el + (arriba a la derecha) > New repository.
+3. Ponle de nombre ArmaduraCristal y dejalo en Public o Private. Pulsa Create repository.
+4. En la pagina del repositorio, pulsa Add file > Upload files.
+5. Descomprime este ZIP en tu PC. Entra en la carpeta Armadura_Cristal_MOD_NeoForge_26.1.2 y arrastra TODO su contenido (incluida la carpeta .github) a la pagina de GitHub. Si no ves .github, activa mostrar archivos ocultos o usa el ZIP completo y carga los archivos manteniendo esa carpeta.
+6. Pulsa Commit changes.
+7. En el repositorio, abre la pestaña Actions. Entra en "Compilar Armadura de Cristal" y espera a que termine con un tilde verde.
+8. Abre esa ejecucion y baja hasta Artifacts. Descarga "Armadura-de-Cristal-JAR".
+9. Descomprime el archivo descargado y copia el .jar dentro de .minecraft/mods.
+10. Inicia Minecraft 26.1.2 con NeoForge.
+
+Si la compilacion falla, abre la ejecucion roja en Actions y comparte una captura del primer error rojo. No instales ningun archivo .jar si la compilacion no termino correctamente.
+
+NOTA: Esto automatiza la compilacion; no afirma que el proyecto ya haya sido compilado ni probado dentro del juego.

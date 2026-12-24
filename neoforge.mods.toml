@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+[[mods]]
+modId="cristal"
+version="1.0.0"
+displayName="Armadura de Cristal"
+description="Armadura y herramientas de Cristal para Minecraft 26.1.2."
+[[dependencies.cristal]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.130,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.cristal]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="NONE"
+side="BOTH"
